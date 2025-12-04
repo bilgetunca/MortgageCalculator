@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Mortgage Calculator</string>
+    <string name="principal">Principal Amount</string>
+    <string name="interest_rate">Interest Rate</string>
+    <string name="years">Years</string>
+    <string name="monthly_payment">Monthly Payment</string>
+    <string name="payment_5_years">Monthly Payment for 5 Years</string>
+    <string name="payment_7_years">Monthly Payment for 7 Years</string>
+    <string name="payment_10_years">Monthly Payment for 10 Years</string>
+    <string name="calculate">Calculate</string>
+    <string name="enter_values">Please enter the values to calculate the monthly payment</string>
+</resources>
